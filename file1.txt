@@ -1,0 +1,13 @@
+git commands
+
+
+git init
+git add filename
+git commit -m "message"
+git status 
+git log
+git log --oneline
+git reset --soft head~count
+git reset head~count
+git reset --hard head ~count
+
